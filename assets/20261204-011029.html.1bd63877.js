@@ -1,0 +1,1 @@
+import{_ as e,o as _,c}from"./app.ca3a154d.js";const r={};function t(o,a){return _(),c("div")}var s=e(r,[["render",t],["__file","20261204-011029.html.vue"]]);export{s as default};
