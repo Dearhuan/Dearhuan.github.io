@@ -1,0 +1,1 @@
+const t=JSON.parse('{"key":"v-7af89f20","path":"/chinaNcovs/20261217-060115.html","title":"","lang":"en-US","frontmatter":{},"excerpt":"","headers":[],"git":{"updatedTime":1798179553000,"contributors":[{"name":"GitHub Action","email":"actions@github.com","commits":1}]},"filePathRelative":"chinaNcovs/20261217-060115.md"}');export{t as data};
